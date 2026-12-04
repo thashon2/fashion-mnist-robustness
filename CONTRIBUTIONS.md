@@ -4,9 +4,13 @@ Update this with **work actually performed**, links to commits, and any joint wo
 
 | Member | Work completed by checkpoint | Evidence (commit/link) |
 |---|---|---|
-| Abdul Aziz Syed | [Responsible for dataset exploration, data preprocessing, dataset splitting, label verification, and implementing the data loading pipeline. Contributed to validating image preprocessing and ensuring the dataset is properly prepared for training and evaluation.] | [Commit SHA] |
-| Thashon Srikantharajah | [Responsible for implementing the baseline CNN classifiers, configuring the training pipeline, and developing the model training and checkpointing functionality. Contributed to running baseline experiments and verifying training and validation performance.] | [Commit SHA] |
-| Umair Ahmed | [Responsible for implementing the proposed shared-feature multi-task CNN architecture, developing the classification heads, and assisting with model evaluation and performance comparison. Contributed to analyzing the multi-task model's performance and identifying potential improvements.] | [Commit SHA] |
+**Abdul Aziz Syed:** Contributed to dataset preparation and preprocessing, including filtering clothing images, handling missing or invalid records, preparing classification labels, and organizing the dataset for training. Assisted with project development, experimentation, and documentation, as well as maintaining and organizing the project files in the GitHub repository.
+
+**Thashon Srikantharajah:** Responsible for implementing and developing the baseline independent CNN models for clothing category, colour, and pattern classification. Contributed to model training, testing, and performance evaluation using PyTorch and Google Colab. Worked on comparing the independent CNN models against the proposed multi-task architecture using classification accuracy, training results, and other evaluation metrics. Also contributed to documenting the model architecture, methodology, and experimental findings.
+
+**Umair Ahmed:** Responsible for implementing the proposed multi-task CNN architecture, including the shared feature extraction layers and three separate classification heads for category, colour, and pattern prediction. Contributed to training and evaluating the multi-task model, analyzing its performance, and comparing its parameter efficiency against the independent CNN models. Also contributed to the inference implementation and project documentation.
+
+**Generative AI Disclosure:** Generative AI tools were used to assist with understanding concepts, improving report organization and wording, and troubleshooting implementation issues. AI assistance was used as a supporting resource during development and documentation. The group reviewed and incorporated the relevant suggestions into the project.
 
 ## Coordination and next steps
 
